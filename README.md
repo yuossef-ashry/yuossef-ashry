@@ -1,12 +1,14 @@
 <div align="center">
 
-# Hey, I'm Youssef Al-Ashry 👋
+# Hey, I'm Youssef El-Ashry 👋
 
 ### Frontend Developer | React • Next.js • TypeScript
 
 **I help turn ideas into modern, responsive, and user-friendly web experiences.**
 
 I build thoughtful interfaces with clean code, accessible design, and attention to the details that make products feel complete.
+
+**[Youssef El-Ashry — Portfolio & Frontend Projects](https://youssef-al-ashry-portfolio.pages.dev/)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssef-mohammed-al-ashry/)
 [![Email](https://img.shields.io/badge/Email-Let's_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yassef0100@gmail.com)
