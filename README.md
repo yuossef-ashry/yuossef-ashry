@@ -8,7 +8,7 @@
 
 I build thoughtful interfaces with clean code, accessible design, and attention to the details that make products feel complete.
 
-**[Youssef El-Ashry — Portfolio & Frontend Projects](https://youssef-al-ashry-portfolio.pages.dev/)**
+**[Youssef El-Ashry — Portfolio & Frontend Projects](https://youssefashry.pages.dev/)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssef-mohammed-al-ashry/)
 [![Email](https://img.shields.io/badge/Email-Let's_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yassef0100@gmail.com)
@@ -62,9 +62,9 @@ I build thoughtful interfaces with clean code, accessible design, and attention 
 
 ### 📌 Featured Projects
 
-I'm curating my strongest React and Next.js projects here. In the meantime, explore my repositories:
-
-**[Explore My Projects →](https://github.com/yuossef-ashry?tab=repositories)**
+- **[Pharos Motors](https://github.com/yuossef-ashry/pharos-motors-site)** — bilingual EN/AR automotive showroom built with Next.js 16, React 19 and TypeScript.
+- **[Iron Alex Gym](https://iron-alex-gym.vercel.app)** — Next.js + TypeScript gym website with a REST API served from route handlers.
+- **[FreshCart](https://freshcart-e-commerce-web-applicatio.vercel.app)** — e-commerce app in React + TypeScript with auth, cart and checkout.
 
 ### 📊 GitHub Activity
 
